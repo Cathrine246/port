@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R. Cathrine | Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0b1120;
+  color: #e5e7eb;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #020617;
+  position: sticky;
+  top: 0;
+}
+
+nav h2 { color: #38bdf8; }
+
+nav a {
+  color: #cbd5f5;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover { color: #38bdf8; }
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero span { color: #38bdf8; }
+
+/* PROFILE IMAGE */
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  margin: 20px 0;
+
+  object-fit: cover;
+  object-position: 50% 15%;
+
+  box-shadow: 0 0 25px #38bdf8;
+  transition: 0.3s;
+}
+
+.profile-img:hover {
+  transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: #38bdf8;
+  border-left: 4px solid #38bdf8;
+  padding-left: 10px;
+}
+
+/* CARD */
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #38bdf8;
+}
+
+/* DETAILS */
+.details {
+  display: none;
+  margin-top: 15px;
+  color: #94a3b8;
+}
+
+.show {
+  display: block;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 10px 18px;
+  background: #38bdf8;
+  color: #020617;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>RC</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO WITHOUT IMAGE -->
+<div class="hero">
+  <h1>Hello, I'm <span>R. Cathrine</span></h1>
+  <p>AI & ML Enthusiast | Full Stack Developer | Power BI</p>
+</div>
+
+<!-- ABOUT WITH IMAGE -->
+<section id="about">
+  <h2>About Me</h2>
+
+  <!-- 🔥 IMAGE HERE -->
+  <div style="text-align:center;">
+    <img src="profile.jpeg" class="profile-img" alt="Cathrine Profile">
+  </div>
+
+  <div class="card">
+    I am an aspiring AI Engineer with a strong foundation in Machine Learning,
+    Computer Vision, and Full Stack Development. I have built real-time AI systems
+    like hand tracking and eye-blink detection. I am passionate about solving
+    real-world problems using intelligent and scalable solutions.
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">Python, Java, JavaScript</div>
+  <div class="card">HTML, CSS, React</div>
+  <div class="card">OpenCV, Mediapipe</div>
+  <div class="card">Power BI</div>
+</section>
+
+<section id="projects">
+  <h2>Projects (Click to View Details)</h2>
+
+  <div class="card" onclick="toggle('p1')">
+    <b>Hand Tracking System</b>
+    <div id="p1" class="details">
+      <b>Description:</b> Detects hand gestures in real-time.<br>
+      <b>Technologies:</b> Python, OpenCV, Mediapipe<br>
+      <b>Methodology:</b><br>
+      • Capture webcam<br>
+      • Detect landmarks<br>
+      • Track gestures
+    </div>
+  </div>
+
+  <div class="card" onclick="toggle('p2')">
+    <b>Eye Blink Detection</b>
+    <div id="p2" class="details">
+      <b>Description:</b> Controls system using eye blinks.<br>
+      <b>Technologies:</b> Python, OpenCV<br>
+      <b>Methodology:</b><br>
+      • Detect eyes<br>
+      • Track blink<br>
+      • Trigger actions
+    </div>
+  </div>
+
+  <div class="card" onclick="toggle('p3')">
+    <b>Clinic Management System</b>
+    <div id="p3" class="details">
+      <b>Description:</b> Manages patients & appointments.<br>
+      <b>Technologies:</b> HTML, CSS, JavaScript<br>
+      <b>Methodology:</b><br>
+      • Store data<br>
+      • Manage records<br>
+      • Dashboard view
+    </div>
+  </div>
+
+  <div class="card" onclick="toggle('p4')">
+    <b>Loyalty Tracker Website</b>
+    <div id="p4" class="details">
+      <b>Description:</b> Tracks customer reward points.<br>
+      <b>Technologies:</b> HTML, CSS, JavaScript<br>
+      <b>Methodology:</b><br>
+      • Store users<br>
+      • Track points<br>
+      • Show analytics
+    </div>
+  </div>
+
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="card">
+    <b>Data Science Trainee</b><br>
+    TECHVOLT SOFTWARE PVT. LTD<br>
+    (Dec 2024)<br><br>
+    • Data Science training<br>
+    • Worked with datasets<br>
+    • Learned ML basics
+  </div>
+
+  <div class="card">
+    <b>Full Stack Developer Intern</b><br>
+    Stellaraa Edutech Pvt Ltd | 2025<br><br>
+    • Built web apps<br>
+    • Frontend & backend work<br>
+    • UI improvement
+  </div>
+
+  <div class="card">
+    <b>Web Development Intern</b><br>
+    CODE BIND TECHNOLOGIES<br>
+    (June 2024)<br><br>
+    • Built web applications<br>
+    • Worked on frontend<br>
+    • Learned basics
+  </div>
+
+  <div class="card">
+    <b>Hackathon Experience</b><br><br>
+    • AppBlitz 2026<br>
+    • SIMATS Hackathon<br><br>
+    • Team collaboration<br>
+    • Built under pressure
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <div class="card">
+    Email: cathrinelivi95@gmail.com<br>
+    Phone: 9789617855<br><br>
+
+    <a href="https://github.com/Cathrine246" target="_blank" class="btn">GitHub</a>
+    <a href="https://www.linkedin.com/in/cathrine-r-6bab32309" target="_blank" class="btn">LinkedIn</a>
+  </div>
+</section>
+
+<script>
+function toggle(id) {
+  document.getElementById(id).classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
