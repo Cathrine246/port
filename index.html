@@ -1,278 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>R. Cathrine | Portfolio</title>
-
-<style>
-body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background: #0b1120;
-  color: #e5e7eb;
-}
-
-/* NAVBAR */
-nav {
-  display: flex;
-  justify-content: space-between;
-  padding: 15px 40px;
-  background: #020617;
-  position: sticky;
-  top: 0;
-}
-
-nav h2 { color: #38bdf8; }
-
-nav a {
-  color: #cbd5f5;
-  margin-left: 20px;
-  text-decoration: none;
-}
-
-nav a:hover { color: #38bdf8; }
-
-/* HERO */
-.hero {
-  text-align: center;
-  padding: 100px 20px;
-}
-
-.hero span { color: #38bdf8; }
-
-/* PROFILE IMAGE */
-.profile-img {
-  width: 160px;
-  height: 160px;
-  border-radius: 50%;
-  border: 3px solid #38bdf8;
-  margin: 20px 0;
-
-  object-fit: cover;
-  object-position: 50% 15%;
-
-  box-shadow: 0 0 25px #38bdf8;
-  transition: 0.3s;
-}
-
-.profile-img:hover {
-  transform: scale(1.1);
-}
-
-/* SECTIONS */
-section {
-  padding: 60px 20px;
-  max-width: 900px;
-  margin: auto;
-}
-
-h2 {
-  color: #38bdf8;
-  border-left: 4px solid #38bdf8;
-  padding-left: 10px;
-}
-
-/* CARD */
-.card {
-  background: #020617;
-  border: 1px solid #1e293b;
-  padding: 20px;
-  border-radius: 10px;
-  margin-bottom: 15px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.card:hover {
-  border-color: #38bdf8;
-}
-
-/* DETAILS */
-.details {
-  display: none;
-  margin-top: 15px;
-  color: #94a3b8;
-}
-
-.show {
-  display: block;
-}
-
-/* BUTTON */
-.btn {
-  display: inline-block;
-  margin-top: 10px;
-  margin-right: 10px;
-  padding: 10px 18px;
-  background: #38bdf8;
-  color: #020617;
-  text-decoration: none;
-  border-radius: 6px;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.btn:hover {
-  background: #0ea5e9;
-  transform: scale(1.05);
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="R. Cathrine — AI & Data Science student, aspiring AI engineer and software developer. Explore projects, internships and skills.">
+  <meta name="theme-color" content="#0b0714">
+  <title>R. Cathrine | AI & Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cathrine home"><span class="brand-mark">C.</span><span>cathrine<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#certifications">Training</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Switch theme">☼</button>
+  </header>
 
-<nav>
-  <h2>RC</h2>
-  <div>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>R. <span class="gradient-text">Cathrine</span></h1>
+        <h2 class="role-line">Aspiring <span id="role-rotator">AI Engineer</span><span class="typing-cursor">|</span></h2>
+        <p class="hero-description">I build thoughtful digital experiences and explore intelligent solutions through AI, machine learning and software development.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-socials"><a href="https://github.com/Cathrine246" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/cathrine-r-6bab32309" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>Based in India</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-halo"><img src="profile.jpeg" alt="Portrait of R. Cathrine" class="profile-photo" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')"><span class="photo-fallback">RC</span></div>
+        <div class="floating-chip chip-ai">✦ AI & ML</div><div class="floating-chip chip-code">⌘ Developer</div>
+        <div class="floating-chip chip-data">▥ Data</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
 
-<!-- HERO WITHOUT IMAGE -->
-<div class="hero">
-  <h1>Hello, I'm <span>R. Cathrine</span></h1>
-  <p>AI & ML Enthusiast | Full Stack Developer | Power BI</p>
-</div>
+    <section class="section-shell section-block" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind. <span class="gradient-text">Builder's mindset.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-copy panel"><p>I'm an Artificial Intelligence and Data Science student with an interest in building useful technology. My learning spans programming, machine learning, computer vision, data analytics and web development.</p><p>I enjoy turning ideas into working prototypes, learning new tools and collaborating on practical problem-solving. I'm currently developing my skills in Java, AI integration and intelligent applications.</p><div class="about-tags"><span>Problem solving</span><span>Continuous learning</span><span>Teamwork</span></div></div>
+        <div class="about-facts">
+          <div class="fact-card"><strong>2027</strong><span>Graduation year</span></div>
+          <div class="fact-card"><strong>AI & DS</strong><span>Degree focus</span></div>
+          <div class="fact-card"><strong>7</strong><span>Featured projects</span></div>
+          <div class="fact-card"><strong>6</strong><span>Internship experiences</span></div>
+        </div>
+      </div>
+    </section>
 
-<!-- ABOUT WITH IMAGE -->
-<section id="about">
-  <h2>About Me</h2>
+    <section class="section-shell section-block" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I WORK WITH</p><h2>Skills & <span class="gradient-text">toolkit</span></h2><p class="section-intro">A growing toolkit across programming, intelligent systems and data.</p></div>
+      <div class="skills-grid">
+        <article class="skill-panel panel"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="skill-pills"><span>Java</span><span>Python</span><span>C</span><span>JavaScript</span></div></article>
+        <article class="skill-panel panel"><div class="skill-icon">✧</div><h3>AI & Data</h3><div class="skill-pills"><span>Machine Learning</span><span>OpenCV</span><span>MediaPipe</span><span>Power BI</span></div></article>
+        <article class="skill-panel panel"><div class="skill-icon">◈</div><h3>Web Development</h3><div class="skill-pills"><span>HTML</span><span>CSS</span><span>React basics</span><span>Full Stack basics</span></div></article>
+        <article class="skill-panel panel"><div class="skill-icon">▤</div><h3>Database & Tools</h3><div class="skill-pills"><span>SQL</span><span>MySQL</span><span>GitHub</span><span>MS Office</span></div></article>
+      </div>
+    </section>
 
-  <!-- 🔥 IMAGE HERE -->
-  <div style="text-align:center;">
-    <img src="profile.jpeg" class="profile-img" alt="Cathrine Profile">
-  </div>
+    <section class="section-shell section-block" id="experience">
+      <div class="section-heading"><p class="eyebrow">WHERE I'VE LEARNED</p><h2>Internship <span class="gradient-text">experience</span></h2><p class="section-intro">Practical learning experiences across software, data, AI and web development.</p></div>
+      <div class="timeline">
+        <article class="timeline-item current"><div class="timeline-marker"></div><div class="timeline-card panel"><div class="timeline-top"><div><h3>Campus Connect Intern</h3><p class="company">Surya Informatics Solutions Pvt. Ltd. · Chennai</p></div><span class="experience-status">Currently working</span></div><p class="timeline-date">October 2026 – January 2027</p><p>Domain: Java with AI Integration. Building practical exposure to Java development and AI-integrated software concepts.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-card panel"><div class="timeline-top"><div><h3>Data Analytics Intern</h3><p class="company">Gen Data Tech · Kovilpatti</p></div><span class="experience-status completed">Completed</span></div><p class="timeline-date">14 May – 14 June 2026</p><p>Internship experience in the data analytics domain.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-card panel"><div class="timeline-top"><div><h3>AI Internship Program</h3><p class="company">Novitech</p></div><span class="experience-status completed">Completed</span></div><p class="timeline-date">9 – 13 June 2025</p><p>Short-term internship program focused on artificial intelligence.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-card panel"><div class="timeline-top"><div><h3>Full Stack Development Intern</h3><p class="company">Stellaraa</p></div><span class="experience-status completed">Completed</span></div><p class="timeline-date">8 February – 8 March 2025</p><p>Practical exposure to full stack development.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-card panel"><div class="timeline-top"><div><h3>Data Science Intern</h3><p class="company">Techvolt Software</p></div><span class="experience-status completed">Completed</span></div><p class="timeline-date">16 – 20 December 2024</p><p>Internship experience in data science and working with data-driven concepts.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-card panel"><div class="timeline-top"><div><h3>Web Development Intern</h3><p class="company">CodeBind</p></div><span class="experience-status completed">Completed</span></div><p class="timeline-date">27 June – 2 July 2024</p><p>Practical exposure to web development fundamentals.</p></div></article>
+      </div>
+    </section>
 
-  <div class="card">
-    I am an aspiring AI Engineer with a strong foundation in Machine Learning,
-    Computer Vision, and Full Stack Development. I have built real-time AI systems
-    like hand tracking and eye-blink detection. I am passionate about solving
-    real-world problems using intelligent and scalable solutions.
-  </div>
-</section>
+    <section class="section-shell section-block" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects I've <span class="gradient-text">worked on</span></h2><p class="section-intro">A mix of AI, computer vision, analytics and web development projects.</p></div>
+      <div class="project-filters" id="project-filters"><button class="filter-btn active" data-filter="all">All projects</button><button class="filter-btn" data-filter="ai">AI & Data</button><button class="filter-btn" data-filter="vision">Computer Vision</button><button class="filter-btn" data-filter="web">Web Development</button></div>
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card panel" data-category="ai"><div class="project-topline"><span>01 / AI & DATA</span><span class="project-symbol">✳</span></div><h3>TrustXAI</h3><p>Explainable AI-enhanced ensemble learning concept for financial fraud and money-mule account detection, with interpretable model insights.</p><div class="project-tags"><span>Python</span><span>Machine Learning</span><span>SHAP / LIME</span><span>Streamlit</span></div><button class="text-link project-more" data-title="TrustXAI" data-detail="An explainable AI project concept for financial fraud detection. It combines supervised and unsupervised detection ideas with explainability methods such as SHAP and LIME, and a dashboard for reviewing suspicious accounts.">View overview ↗</button></article>
+        <article class="project-card panel" data-category="ai"><div class="project-topline"><span>02 / AI & DATA</span><span class="project-symbol">⌁</span></div><h3>Telecom Retention System</h3><p>Customer churn prediction project using the Random Forest algorithm to support customer retention analysis.</p><div class="project-tags"><span>Python</span><span>Random Forest</span><span>Flask</span><span>Data Analysis</span></div><button class="text-link project-more" data-title="Telecom Retention System" data-detail="A customer churn prediction project using a Random Forest classification approach. The planned workflow includes dataset preparation, model training and a Flask-based interface.">View overview ↗</button></article>
+        <article class="project-card panel" data-category="ai"><div class="project-topline"><span>03 / AI & IOT</span><span class="project-symbol">⌬</span></div><h3>AquaWeed AI</h3><p>Smart seaweed health monitoring concept combining AI and IoT sensor data for aquaculture monitoring.</p><div class="project-tags"><span>AI / ML</span><span>IoT</span><span>ESP32</span><span>OpenCV</span></div><button class="text-link project-more" data-title="AquaWeed AI" data-detail="A smart seaweed health monitoring system concept using an ESP32, environmental sensors and camera-based AI analysis to support monitoring of seaweed growing conditions.">View overview ↗</button></article>
+        <article class="project-card panel" data-category="vision"><div class="project-topline"><span>04 / COMPUTER VISION</span><span class="project-symbol">◎</span></div><h3>Hand Tracking System</h3><p>Detects and tracks hand landmarks and gestures in real time using a camera feed.</p><div class="project-tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span></div><button class="text-link project-more" data-title="Hand Tracking System" data-detail="Captures webcam input, detects hand landmarks and tracks gestures using Python, OpenCV and MediaPipe.">View overview ↗</button></article>
+        <article class="project-card panel" data-category="vision"><div class="project-topline"><span>05 / COMPUTER VISION</span><span class="project-symbol">◉</span></div><h3>Eye Blink Detection</h3><p>Detects eye blinks through camera input and can trigger actions based on blink events.</p><div class="project-tags"><span>Python</span><span>OpenCV</span><span>Computer Vision</span></div><button class="text-link project-more" data-title="Eye Blink Detection" data-detail="Uses camera input and computer vision techniques to detect eyes, track blink events and trigger actions.">View overview ↗</button></article>
+        <article class="project-card panel" data-category="web"><div class="project-topline"><span>06 / WEB DEVELOPMENT</span><span class="project-symbol">▦</span></div><h3>Clinic Management System</h3><p>A web-based system concept for organizing patient records and appointments.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><button class="text-link project-more" data-title="Clinic Management System" data-detail="A web project designed around patient record management, appointment organization and a dashboard view.">View overview ↗</button></article>
+        <article class="project-card panel" data-category="web"><div class="project-topline"><span>07 / WEB DEVELOPMENT</span><span class="project-symbol">◇</span></div><h3>Loyalty Tracker Website</h3><p>Tracks customer reward points and presents loyalty information in a simple web interface.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><button class="text-link project-more" data-title="Loyalty Tracker Website" data-detail="A website concept for storing customer information, tracking reward points and displaying loyalty analytics.">View overview ↗</button></article>
+      </div>
+      <p class="project-note">Project descriptions are concise portfolio summaries. Add repository links, screenshots and verified outcomes as each project is published.</p>
+    </section>
 
-<section id="skills">
-  <h2>Skills</h2>
-  <div class="card">Python, Java, JavaScript</div>
-  <div class="card">HTML, CSS, React</div>
-  <div class="card">OpenCV, Mediapipe</div>
-  <div class="card">Power BI</div>
-</section>
+    <section class="section-shell section-block" id="certifications">
+      <div class="section-heading"><p class="eyebrow">KEEP LEARNING</p><h2>Training & <span class="gradient-text">certifications</span></h2></div>
+      <div class="training-grid">
+        <article class="panel training-card"><span class="training-icon">⌘</span><div><h3>LeSuccess – 50-Day Training</h3><p>Java, Data Structures & Algorithms, MySQL and Groovy.</p></div></article>
+        <article class="panel training-card"><span class="training-icon">✧</span><div><h3>Novitech – MERN Roadmap</h3><p>Learning roadmap focused on the MERN stack.</p></div></article>
+        <article class="panel training-card"><span class="training-icon">▤</span><div><h3>LinkedIn Learning</h3><p>Prompt Engineering, SQL Basic Queries, Data Analytics Foundations, AI Project Management and Effective Communication.</p></div></article>
+      </div>
+      <p class="project-note">Add certificate URLs or images to individual cards when ready.</p>
+    </section>
 
-<section id="projects">
-  <h2>Projects (Click to View Details)</h2>
+    <section class="section-shell section-block" id="achievements">
+      <div class="section-heading"><p class="eyebrow">MILESTONES</p><h2>Achievements & <span class="gradient-text">activities</span></h2></div>
+      <div class="achievement-grid">
+        <article class="panel achievement-card"><span>🏸</span><h3>Anna University Zonal Badminton</h3><p>Third place in the 2023–24 and 2024–25 zonal competitions.</p></article>
+        <article class="panel achievement-card"><span>⚡</span><h3>24-Hour Hackathon</h3><p>Participated in the SIMATS Engineering and PSR Engineering hackathon.</p></article>
+        <article class="panel achievement-card"><span>✦</span><h3>AppBlitz 2026 Buildathon</h3><p>Participated as part of team Tiny Coders.</p></article>
+        <article class="panel achievement-card"><span>⌘</span><h3>Coding Symposium</h3><p>First prize in a CSE symposium coding round.</p></article>
+      </div>
+    </section>
 
-  <div class="card" onclick="toggle('p1')">
-    <b>Hand Tracking System</b>
-    <div id="p1" class="details">
-      <b>Description:</b> Detects hand gestures in real-time.<br>
-      <b>Technologies:</b> Python, OpenCV, Mediapipe<br>
-      <b>Methodology:</b><br>
-      • Capture webcam<br>
-      • Detect landmarks<br>
-      • Track gestures
-    </div>
-  </div>
+    <section class="section-shell github-section section-block" id="github">
+      <div class="section-heading"><p class="eyebrow">CODE & CONTRIBUTIONS</p><h2>Find me on <span class="gradient-text">GitHub</span></h2><p class="section-intro">A live snapshot of my public repositories.</p></div>
+      <div class="github-panel panel"><div class="github-profile"><div class="github-avatar">GH</div><div><h3>Cathrine246</h3><a href="https://github.com/Cathrine246" target="_blank" rel="noreferrer">github.com/Cathrine246 ↗</a></div></div><div class="github-stats"><div><strong id="github-repos">—</strong><span>Public repos</span></div><div><strong id="github-followers">—</strong><span>Followers</span></div><div><strong id="github-following">—</strong><span>Following</span></div></div><p class="github-message" id="github-message" aria-live="polite">Loading public GitHub profile…</p><div id="github-repo-list" class="repo-list"></div></div>
+    </section>
 
-  <div class="card" onclick="toggle('p2')">
-    <b>Eye Blink Detection</b>
-    <div id="p2" class="details">
-      <b>Description:</b> Controls system using eye blinks.<br>
-      <b>Technologies:</b> Python, OpenCV<br>
-      <b>Methodology:</b><br>
-      • Detect eyes<br>
-      • Track blink<br>
-      • Trigger actions
-    </div>
-  </div>
+    <section class="section-shell section-block contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's build something <span class="gradient-text">meaningful.</span></h2><p class="section-intro">I'd love to connect, learn and explore opportunities.</p></div>
+      <div class="contact-grid"><div class="panel contact-card"><p class="contact-label">EMAIL</p><a href="mailto:cathrinelivi95@gmail.com">cathrinelivi95@gmail.com ↗</a><p class="contact-label">PHONE</p><a href="tel:+919789617855">+91 97896 17855</a><p class="contact-label">ELSEWHERE</p><div class="contact-links"><a href="https://github.com/Cathrine246" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/cathrine-r-6bab32309" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div><form class="panel contact-form" id="contact-form"><label for="visitor-name">Your name</label><input id="visitor-name" name="name" placeholder="Enter your name" required><label for="visitor-email">Your email</label><input id="visitor-email" name="email" type="email" placeholder="Enter your email" required><label for="visitor-message">Message</label><textarea id="visitor-message" name="message" rows="4" placeholder="How can we connect?" required></textarea><button class="button button-primary" type="submit">Open email draft ↗</button><p class="form-note">This form opens your email app with the message prepared; it does not store submissions.</p></form></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">C.</span><span>cathrine<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity. © <span id="year"></span> R. Cathrine.</p><a href="#home">Back to top ↑</a></footer>
 
-  <div class="card" onclick="toggle('p3')">
-    <b>Clinic Management System</b>
-    <div id="p3" class="details">
-      <b>Description:</b> Manages patients & appointments.<br>
-      <b>Technologies:</b> HTML, CSS, JavaScript<br>
-      <b>Methodology:</b><br>
-      • Store data<br>
-      • Manage records<br>
-      • Dashboard view
-    </div>
-  </div>
+  <button class="assistant-launcher" id="assistant-launcher" aria-label="Open portfolio assistant" title="Ask my portfolio assistant">✦</button>
+  <aside class="assistant-panel" id="assistant-panel" aria-label="Portfolio assistant" aria-hidden="true">
+    <div class="assistant-header"><div><span class="assistant-spark">✦</span><strong>Ask Cathrine's portfolio</strong><small>Quick answers about my work</small></div><button id="assistant-close" aria-label="Close assistant">×</button></div>
+    <div class="assistant-messages" id="assistant-messages"><div class="assistant-bubble bot">Hi! I'm the portfolio assistant. Ask me about Cathrine's skills, projects, internships or contact details.</div></div>
+    <div class="assistant-suggestions"><button data-question="Tell me about your projects">Projects</button><button data-question="What internships have you completed?">Internships</button><button data-question="What are your technical skills?">Skills</button></div>
+    <form id="assistant-form" class="assistant-input"><input id="assistant-question" placeholder="Ask a question…" autocomplete="off" aria-label="Ask a question"><button type="submit" aria-label="Send question">➤</button></form>
+    <p class="assistant-disclaimer">Demo assistant · Answers from portfolio content only</p>
+  </aside>
 
-  <div class="card" onclick="toggle('p4')">
-    <b>Loyalty Tracker Website</b>
-    <div id="p4" class="details">
-      <b>Description:</b> Tracks customer reward points.<br>
-      <b>Technologies:</b> HTML, CSS, JavaScript<br>
-      <b>Methodology:</b><br>
-      • Store users<br>
-      • Track points<br>
-      • Show analytics
-    </div>
-  </div>
-
-</section>
-
-<section id="experience">
-  <h2>Experience</h2>
-
-  <div class="card">
-    <b>Data Science Trainee</b><br>
-    TECHVOLT SOFTWARE PVT. LTD<br>
-    (Dec 2024)<br><br>
-    • Data Science training<br>
-    • Worked with datasets<br>
-    • Learned ML basics
-  </div>
-
-  <div class="card">
-    <b>Full Stack Developer Intern</b><br>
-    Stellaraa Edutech Pvt Ltd | 2025<br><br>
-    • Built web apps<br>
-    • Frontend & backend work<br>
-    • UI improvement
-  </div>
-
-  <div class="card">
-    <b>Web Development Intern</b><br>
-    CODE BIND TECHNOLOGIES<br>
-    (June 2024)<br><br>
-    • Built web applications<br>
-    • Worked on frontend<br>
-    • Learned basics
-  </div>
-
-  <div class="card">
-    <b>Hackathon Experience</b><br><br>
-    • AppBlitz 2026<br>
-    • SIMATS Hackathon<br><br>
-    • Team collaboration<br>
-    • Built under pressure
-  </div>
-
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-
-  <div class="card">
-    Email: cathrinelivi95@gmail.com<br>
-    Phone: 9789617855<br><br>
-
-    <a href="https://github.com/Cathrine246" target="_blank" class="btn">GitHub</a>
-    <a href="https://www.linkedin.com/in/cathrine-r-6bab32309" target="_blank" class="btn">LinkedIn</a>
-  </div>
-</section>
-
-<script>
-function toggle(id) {
-  document.getElementById(id).classList.toggle("show");
-}
-</script>
-
+  <dialog class="project-dialog" id="project-dialog"><button class="dialog-close" id="dialog-close" aria-label="Close dialog">×</button><p class="eyebrow">PROJECT OVERVIEW</p><h2 id="dialog-title"></h2><p id="dialog-detail"></p></dialog>
+  <script src="js/script.js"></script>
+  <script src="js/assistant.js"></script>
 </body>
 </html>
